@@ -5,6 +5,10 @@
   "description": "AI video editor with 50 zero-credit cloud timeline tools, 60fps web capture, and Studio review.",
   "version": "0.1.0",
   "websiteUrl": "https://rookie.neuronworks.co.uk/mcp",
+  "repository": {
+    "url": "https://github.com/sylasxu/rookie-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://rookie.neuronworks.co.uk/icon-512.png",
